@@ -45,7 +45,11 @@ namespace APP\template { class TemplateManager {
 } }
 namespace {
     define('PKP_STRICT_MODE', true);
-    require __DIR__ . '/fixtures/Issue.php';
+    $issueVersion = $argv[1] ?? '3.4';
+    if (!in_array($issueVersion, ['3.4', '3.5'], true)) {
+        throw new \RuntimeException('Expected issue class version 3.4 or 3.5');
+    }
+    require __DIR__ . '/fixtures/' . ($issueVersion === '3.5' ? 'Issue35.php' : 'Issue.php');
     require __DIR__ . '/../categoryIssue/CategoryIssuePlugin.php';
 
     function __($key, $params = [], $locale = null) {
@@ -164,5 +168,5 @@ namespace {
     [$p, $tm] = plugin();
     \APP\facades\Repo::$issues->items[7] = issue(['number' => '', 'year' => 2026]);
     check(str_contains(render($p, submission(49)), '>2026</a>'), 'Year-only issue without a blank number');
-    echo "PASS: $checks PHP behavior checks\n";
+    echo "PASS: $checks PHP behavior checks for OJS $issueVersion\n";
 }

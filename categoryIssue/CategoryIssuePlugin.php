@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Category issue links for OJS 3.4.
+ * Category issue links for OJS 3.4 and 3.5.
  * SPDX-License-Identifier: GPL-3.0-only
  */
 

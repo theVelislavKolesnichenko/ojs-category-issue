@@ -8,3 +8,8 @@ Copyright (c) 2014-2021 Simon Fraser University
 Copyright (c) 2003-2021 John Willinsky
 Distributed under GNU GPL v3. Its original notices are preserved.
 The fixture is used only by the tests and is not included in the installation archive.
+
+tests/fixtures/Issue35.php is from Open Journal Systems 3.5.0.6:
+https://github.com/pkp/ojs/blob/3_5_0-6/classes/issue/Issue.php
+Its original copyright and GNU GPL v3 notices are preserved.
+It is a test fixture and is not included in the installation archive.

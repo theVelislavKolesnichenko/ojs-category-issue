@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3.0 — 2026-12-06
+
+- Validate OJS 3.5.0.6 support against its actual issue class and rendered category pages.
+- Preserve the existing runtime behavior and OJS 3.4 compatibility.
+- Add a second upstream issue-class fixture and document integration results.
+
 ## 1.0.2.1 — 2026-12-06
 
 - Includes Bulgarian and English translations.

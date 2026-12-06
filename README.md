@@ -13,16 +13,16 @@ The plugin uses the current publication's issue assignment. The label follows th
 
 ## Compatibility
 
-- Tested on **OJS 3.4.0-4** with the **Default Theme**.
+- Supports **OJS 3.4.0-4** and **OJS 3.5.0.6**, with the **Default Theme**.
 - Bulgarian (`bg`) and English (`en`) are included.
-- Other OJS 3.4 releases and themes need separate testing.
-- OJS 3.5 compatibility has not been verified.
+- Other patch releases and themes need separate testing.
+- See [Compatibility checks](COMPATIBILITY.md) for environments, results, and test scope.
 
 The theme must render `frontend/pages/catalogCategory.tpl` and the `Templates::Issue::Issue::Article` hook. Positioning uses `.obj_article_summary`, `.meta`, `.authors`, and `.pages`. Without JavaScript, the issue link remains at the end of the article summary.
 
 ## Installation
 
-1. Download `categoryIssue-1.0.2.1.tar.gz` from [Releases](https://github.com/theVelislavKolesnichenko/ojs-category-issue/releases/latest).
+1. Download `categoryIssue-1.0.3.0.tar.gz` from [Releases](https://github.com/theVelislavKolesnichenko/ojs-category-issue/releases/latest).
 2. Sign in to OJS as a site administrator.
 3. Open **Settings → Website → Plugins → Installed Plugins → Upload a New Plugin**.
 4. Upload the `.tar.gz` archive and save.
@@ -36,16 +36,17 @@ Disabling the plugin removes its output on subsequent page loads. It does not ch
 
 ## Testing
 
-Run with PHP 8.2:
+Run with PHP 8.2 or 8.3:
 
 ```sh
-php tests/plugin.php
+php tests/plugin.php 3.4
+php tests/plugin.php 3.5
 node --check categoryIssue/js/categoryIssue.js
 ```
 
-The tests use the OJS 3.4.0-4 issue class and doubles for the surrounding framework. They cover issue labels in both languages, URL generation, journal boundaries, missing and unpublished issues, escaping, and repeated rendering.
+The tests use the actual issue classes from OJS 3.4.0-4 and OJS 3.5.0.6 and doubles for the surrounding framework. They cover issue labels in both languages, URL generation, journal boundaries, missing and unpublished issues, escaping, and repeated rendering.
 
-These are standalone tests, not a complete OJS installation test. Live checks covered Bulgarian and English pages on OJS 3.4.0-4 with the Default Theme.
+The commands above run standalone tests. A separate OJS 3.5.0.6 integration check covered both languages, actual PostgreSQL queries, and the rendered issue, category, and archive pages. See [Compatibility checks](COMPATIBILITY.md).
 
 ## Building an installation archive
 
@@ -73,4 +74,4 @@ GNU General Public License, version 3 only (`GPL-3.0-only`). See [LICENSE](LICEN
 
 Изтеглете готовия `.tar.gz` архив от **Releases**, качете го през **Настройки → Уебсайт → Плъгини** и включете **„Брой на публикацията в категориите“**. Етикетите на менюто може да се различават според превода.
 
-Проверен е с **OJS 3.4.0-4** и стандартната тема на български и английски. Съвместимостта с OJS 3.5 не е проверена.
+Поддържа **OJS 3.4.0-4** и **OJS 3.5.0.6** със стандартната тема на български и английски. Проверените среди и обхватът на тестовете са описани в [COMPATIBILITY.md](COMPATIBILITY.md).
