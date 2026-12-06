@@ -1,0 +1,3 @@
+Copyright (c) 2026 Category Issue plugin contributors.
+SPDX-License-Identifier: GPL-3.0-only
+See LICENSE.txt for the license terms.

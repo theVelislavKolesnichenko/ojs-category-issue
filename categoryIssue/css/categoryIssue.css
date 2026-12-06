@@ -1,0 +1,59 @@
+.page_catalog_category .obj_article_summary .category-issue {
+    display: block;
+    clear: both;
+    margin-top: 0.25em;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+.page_catalog_category .category-issue__link {
+    white-space: normal;
+}
+
+/* Keep the issue link and page range together, alongside the authors. */
+.page_catalog_category .obj_article_summary .meta.category-issue-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25em 1em;
+}
+
+.page_catalog_category .obj_article_summary .category-issue-meta > .authors {
+    flex: 1 1 16em;
+    min-width: 0;
+    width: auto;
+    padding-right: 0;
+}
+
+.page_catalog_category .obj_article_summary .pages.category-issue-pages {
+    position: static;
+    flex: 0 0 auto;
+    width: auto;
+    margin-inline-start: auto;
+    white-space: nowrap;
+}
+
+.page_catalog_category .obj_article_summary .category-issue-pages .category-issue {
+    display: inline;
+    clear: none;
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.page_catalog_category .category-issue-pages .category-issue__link {
+    white-space: nowrap;
+}
+
+/* Hide the label visually, but keep it available to screen readers. */
+.page_catalog_category .category-issue-pages .category-issue__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

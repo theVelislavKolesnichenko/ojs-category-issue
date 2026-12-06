@@ -1,0 +1,10 @@
+Category Issue
+Copyright (c) 2026 Category Issue plugin contributors.
+License: GPL-3.0-only. See LICENSE.
+
+tests/fixtures/Issue.php is from Open Journal Systems 3.4.0-4:
+https://github.com/pkp/ojs/blob/3_4_0-4/classes/issue/Issue.php
+Copyright (c) 2014-2021 Simon Fraser University
+Copyright (c) 2003-2021 John Willinsky
+Distributed under GNU GPL v3. Its original notices are preserved.
+The fixture is used only by the tests and is not included in the installation archive.
